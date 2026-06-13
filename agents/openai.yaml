@@ -1,0 +1,6 @@
+interface:
+  display_name: "Skincare Launch Analysis"
+  short_description: "Build Feishu launch feedback reports"
+  default_prompt: "Use $skincare-launch-analysis to create an internal Feishu document reviewing a skincare new product launch from sales, channel, customer, product story, and PSR materials."
+policy:
+  allow_implicit_invocation: true
